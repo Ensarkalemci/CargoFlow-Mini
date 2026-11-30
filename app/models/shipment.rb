@@ -7,9 +7,9 @@ class Shipment < ApplicationRecord
   validates :tracking_number, uniqueness: true
 
 
-  VALID_STATUSES = ["pending","in_transit","delivered"]
+  VALID_STATUSES = [ "pending", "in_transit", "delivered" ]
   validates :status, inclusion: { in: VALID_STATUSES }
-  
+
 
   private
 
